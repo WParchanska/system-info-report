@@ -1,0 +1,22 @@
+=== RAPORT SYSTEMOWY ===
+Wygenerowano: Tue Oct  7 13:19:07 CEST 2025
+===============================
+Użytkownik: kluski
+
+=== DYSK ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G  1.9G  954G   1% /
+
+=== TOP 3 PROCESY CPU ===
+PID COMMAND %CPU
+   2741 system_info.sh  33.3
+      1 systemd          0.0
+   1870 bash             0.0
+
+=== DODATKOWE INFO ===
+Czas pracy systemu: up 1 hour, 38 minutes
+Hostname: DESKTOP-PFT8P6V
+Pamięć (free -h):
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       582Mi       3.2Gi       3.2Mi       165Mi       3.2Gi
+
